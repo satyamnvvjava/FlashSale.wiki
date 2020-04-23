@@ -1,1 +1,1 @@
-Welcome to the FlashSale wiki!
+The below is the ER diagram for FlashSale Service DB![](https://github.com/satyamnvvjava/FlashSale/blob/master/FlashServiceERD.png)
